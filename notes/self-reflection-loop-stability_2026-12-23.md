@@ -1,6 +1,6 @@
 # 🤖 Self-Reflection Loop Stability
 
-Self-reflection loops let agents evaluate past actions, but without bounded horizons they risk infinite regress; imposing meta‑level convergence criteria ensures useful introspection without stalling decision pipelines and maintaining operational efficiency.
+Ensuring self‑reflection loops converge requires bounded meta‑updates and explicit confidence decay; otherwise recursive self‑modification can amplify errors, leading to divergent goals and loss of alignment.
 
 ---
 *Generated on 2026-12-23*
